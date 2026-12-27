@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tabletopia Studio"
+  short_description: "Blender miniatures, animated GLB and 3D prints"
+  default_prompt: "Use $tabletopia-studio to create a tabletop miniature, preview it and check the exported files."
