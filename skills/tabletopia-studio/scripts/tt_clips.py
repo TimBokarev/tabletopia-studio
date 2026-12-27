@@ -44,7 +44,7 @@ def sheet(report):
     def safe(x):
         return str(x).replace('|','&#124;').replace('\n',' ')
     lines=['# '+report['file'],'']+['- '+m for m in report['warnings']]
-    for group,title in [('base','Base / Базовые'),('game','Game events / События игры')]:
+    for group,title in [('base','Base animations'),('game','Game events')]:
         rows=[(k,c) for k,c in report['clips'].items() if c['group']==group]
         if not rows:continue
         lines+=['','## '+title,'','| Clip | Seconds | Mode | Event | Trigger | Target | Action | Stop |',

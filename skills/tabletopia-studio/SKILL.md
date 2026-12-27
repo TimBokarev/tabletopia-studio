@@ -1,6 +1,6 @@
 ---
 name: tabletopia-studio
-description: Create, adapt or check tabletop 3D pieces in Blender for Tabletopia, including animated GLB figures, tokens, dice, props, boards and reliefs. Prepare separate STL or 3MF models, fit samples and slicing guidance for 3D printing. Фигурки Tabletopia, анимация GLB, поля и 3D-печать.
+description: Create, adapt or check tabletop 3D pieces in Blender for Tabletopia, including animated GLB figures, tokens, dice, props, boards and reliefs. Prepare separate STL or 3MF models, fit samples and slicing guidance for 3D printing.
 ---
 
 # Tabletopia Studio
