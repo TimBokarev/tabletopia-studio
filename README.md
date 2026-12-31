@@ -1,6 +1,6 @@
 # Tabletopia Studio
 
-The new Tabletopia [https://studio.tabletopia.com/]([url](https://studio.tabletopia.com/)) supports **custom 3D game pieces, character animation and sound effects**. Pick up a figure and it can wobble in your hand. Click it and it can wave. Put it back on the board and the table plays a placement sound.
+The new Tabletopia [https://studio.tabletopia.com/] supports **custom 3D game pieces, character animation and sound effects**. Pick up a figure and it can wobble in your hand. Click it and it can wave. Put it back on the board and the table plays a placement sound.
 
 Tabletopia Studio is a **Codex skill for game designers**. Give Codex a sketch, a character sheet or a written description. It uses Blender on your computer to build the model, rig it and export one animated GLB per piece. You can also ask for a separate model for 3D printing.
 
